@@ -1,0 +1,406 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3C2F1D;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #3C2F1D;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    color: #f5efe3;
+    letter-spacing: 8px;
+}
+
+.subtitle {
+    color: #d9c9a8;
+    letter-spacing: 5px;
+}
+
+/* Меню */
+nav {
+    background-color: #3b2d1a;
+    padding: 5px;
+}
+
+.link {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    
+}
+
+.link li {
+    padding: 2px;
+    flex: 1;
+}
+
+.link a {
+    display: block;
+    text-align: center;
+    padding: 16px;
+    background-color: #6d5432;
+    color: #f5efe3;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.link a:hover {
+    background-color: #7d6340; 
+}
+
+.link a.active {
+    font-weight: bold;
+}
+
+.block{
+    background-color: #e9d5b0;
+    width: 100%;
+}
+
+.block_text {
+    padding: 20px 40px;
+    max-width: 900px;      
+    margin: 0 auto;        
+}
+
+h2 {
+    font-size: 26px;
+    text-align: center;
+    color: #564A3C;
+}
+
+p{
+    color: #3C2F1D;
+}
+.lead {
+    text-align: center;
+    font-style: italic;
+    color: #6d5432;
+}
+
+h3 {
+    font-size: 20px;
+    text-align: center;
+    margin: 30px 0 15px;
+    color: #564A3C;
+}
+
+.text-img{
+    text-align: center;
+}
+
+.photo {
+    text-align: center;      
+    margin: 30px 0;      
+}
+
+.photo img {
+    max-width: 600px;        
+    width: 100%;            
+    height: auto;            
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}      
+
+.photo-container {
+    text-align: center; 
+    margin: 1em 0;
+}
+
+.photo-container img{
+    max-width: 600px;
+    width: 100%; 
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.works-list {
+    background-color: #f2e6cd;
+    border-radius: 15px;
+}
+
+.citat-box {
+    background-color: #f2e6cd;      
+    border: 7px solid #B99E78;      
+    border-radius: 15px;            
+    padding: 25px 30px;
+    margin: 30px 0;
+    text-align: center;
+}
+
+.citat-box p {
+    font-style: italic;
+    margin: 0;
+}
+
+.author {
+    display: block;                 
+    text-align: right;
+    margin-top: 10px;
+}
+
+.footer{
+    background-color: #3b2d1a;
+    width: 100%;
+    padding: 10px;
+}
+
+.footer p{
+    margin: 0;
+    color: #d3cab8;
+   
+}
+
+a {
+    color: #543a20;
+}
+
+.media-card,
+.saved-note {
+    background-color: #f2e6cd;
+    border: 1px solid #b99e78;
+    border-radius: 8px;
+    margin: 20px 0;
+    padding: 16px;
+}
+
+.media-card audio {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 8px 0;
+}
+
+.catalog-search {
+    margin-bottom: 12px;
+    max-width: 400px;
+}
+
+.catalog-search label,
+.field label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.works-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background-color: #f2e6cd;
+    overflow-wrap: anywhere;
+}
+
+.works-table th,
+.works-table td {
+    padding: 8px 12px;
+    border: 1px solid #b99e78;
+    vertical-align: top;
+}
+
+.works-table thead {
+    background-color: #6d5432;
+    color: #f5efe3;
+}
+
+.works-table th[scope="row"] {
+    font-weight: normal;
+}
+
+.works-table :is(th, td):nth-child(2) {
+    white-space: nowrap;
+}
+
+.status:empty {
+    margin: 0;
+}
+
+.museum-video {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.molotor, .phorte {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.molotor img, .phorte img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.museum-video video,
+.video-placeholder {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    background-color: #3c2f1d;
+    color: #f5efe3;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.video-placeholder {
+    display: grid;
+    place-items: center;
+    margin: 0;
+    padding: 16px;
+}
+
+.museum-video figcaption {
+    margin-top: 6px;
+}
+
+.note-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.field-wide {
+    grid-column: 1 / -1;
+}
+
+.catalog-search input,
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #8e6e44;
+    border-radius: 5px;
+    background-color: #faf4e8;
+    color: inherit;
+    font: inherit;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.note-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.note-actions button {
+    padding: 8px 14px;
+    border: 1px solid #6d5432;
+    border-radius: 5px;
+    background-color: #6d5432;
+    color: #f5efe3;
+    font: inherit;
+    cursor: pointer;
+}
+
+.note-actions .button-secondary {
+    background-color: transparent;
+    color: #543a20;
+}
+
+.saved-note {
+    overflow-wrap: anywhere;
+}
+
+.saved-note h3 {
+    margin: 0;
+    text-align: left;
+}
+
+.saved-note p {
+    margin: 6px 0 0;
+    white-space: pre-wrap;
+}
+
+.museum-video [hidden] {
+    display: none;
+}
+
+:is(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid #3c2f1d;
+    outline-offset: 3px;
+}
+
+nav a:focus-visible {
+    outline-color: #f5efe3;
+    outline-offset: -3px;
+}
+
+.burger {
+    display: none;
+    background: none;
+    border: none;
+    color: #f5efe3;
+    font-size: 28px;
+    padding: 10px 16px;
+    cursor: pointer;
+    width: 100%;
+    text-align: right;
+}
+
+.burger:hover {
+    color: #d9c9a8;
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: block;
+    }
+
+    .link {
+        display: none;
+        flex-direction: column;
+    }
+
+    .link.open {
+        display: flex;
+    }
+
+    .link li {
+        flex: none;
+        width: 100%;
+    }
+
+    .link a {
+        border-bottom: 1px solid #3b2d1a;
+        padding: 14px 16px;
+    }
+
+    .block_text {
+        padding: 15px 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    #colorTable th,
+    #colorTable td {
+        padding: 8px 6px;
+        font-size: 0.9em;
+    }
+
+    .media-controls button {
+        padding: 8px 12px;
+        font-size: 0.9em;
+    }
+}

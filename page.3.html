@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D-Музей — Александр Скрябин</title>
+    <link rel="stylesheet" href="style/style.css">
+    <script src="scripts/museum.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Композитор</h1>
+        <p class="subtitle">серебряного века</p>
+    </header>
+
+    <nav aria-label="Разделы сайта">
+       <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
+        <ul class="link" id="navMenu">
+            <li class="page1">
+                <a href="index.html">Биография</a>
+            </li>
+            <li class="page2">
+                <a href="page.2.html">Творчество</a>
+            </li>
+            <li class="page3">
+                <a href="page.3.html" class="active" aria-current="page">3D-Музей</a>
+            </li>
+        </ul>
+    </nav>
+    <main class="block">
+        <section class="block_text">
+            <h2>Интерактивный 3D-Музей</h2>
+            <p class="lead">Исследуйте артефакты эпохи Скрябина в 
+                трёхмерном пространстве</p>
+            <h3>Молоток</h2>
+            <p class="text-img">В детстве, когда у будущего композитора появился собственный рояль, 
+                дядя подарил ему набор столярных 
+                инструментов, из которого сохранился только молоточек. 
+                С его помощью юный Скрябин создавал модели роялей. </p>
+            <h3>Фортепиано</h3>
+            <p class="text-img">Для Александра Скрябина фортепиано было не 
+                просто инструментом — это стало основой его творческого «я». 
+                Это был главный канал, через который он воплощал свои 
+                самые смелые замыслы. </p>
+            <p class="text-img"></p>
+            <figure class="museum-video">
+                <video id="museum-video" src="media/museum.mp4" controls playsinline preload="metadata"
+                    aria-labelledby="museum-video-caption">
+                    Ваш браузер не поддерживает встроенное видео.
+                </video>
+                <p class="video-placeholder" id="museum-video-placeholder" hidden></p>
+            </figure>
+            <div class="quote-box">
+                <p>«Моя музыка — это не просто звуки. Это свет, цвет 
+                    и движение вселенной».</p>
+                <span class="author">— Александр Скрябин</span>
+            </div>
+
+
+        </section>
+
+        <section class="block_text museum-note" aria-labelledby="note-title">
+            <h2 id="note-title">Заметка о посещении</h2>
+            <form id="museum-note-form" aria-describedby="note-hint" hidden>
+                <div class="note-fields">
+                    <div class="field">
+                        <label for="visitor-name">Ваше имя</label>
+                        <input id="visitor-name" name="visitor" type="text" autocomplete="given-name"
+                            maxlength="60" pattern=".*\S.*" required>
+                    </div>
+                    <div class="field">
+                        <label for="visitor-topic">Что вас заинтересовало?</label>
+                        <select id="visitor-topic" name="topic" required>
+                            <option value="">Выберите тему</option>
+                            <option>Биография Скрябина</option>
+                            <option>Музыка и цвет</option>
+                            <option>3D-экспозиция</option>
+                        </select>
+                    </div>
+                    <div class="field field-wide">
+                        <label for="visitor-comment">Ваше впечатление</label>
+                        <textarea id="visitor-comment" name="comment" rows="4" maxlength="500" required></textarea>
+                    </div>
+                </div>
+                <div class="note-actions">
+                    <button type="submit">Сохранить заметку</button>
+                    <button type="button" class="button-secondary" id="delete-museum-note" hidden>Удалить заметку</button>
+                </div>
+            </form>
+            <noscript><p>Для сохранения заметки включите JavaScript в браузере.</p></noscript>
+            <p id="note-status" class="status" role="status"></p>
+            <div id="saved-museum-note"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>«О жизни и творчестве А. Н. Скрябина»</p>
+        <p class="copyright">2026 Сайт Видничук Елизаветы</p>
+    </footer>
+<script>
+    const burger = document.getElementById('burgerBtn');
+    const menu = document.getElementById('navMenu');
+
+    burger.addEventListener('click', function () {
+        menu.classList.toggle('open');
+    });
+</script>
+</body>
+</html>
